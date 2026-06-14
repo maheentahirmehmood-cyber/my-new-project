@@ -1,0 +1,16 @@
+<h2>🔥 Error Counts</h2>
+<ul>
+    {% for code, count in error_counts.items() %}
+        <li>{{ code }} : {{ count }}</li>
+    {% endfor %}
+</ul>
+
+<h2>⏰ Traffic by Hour</h2>
+<ul>
+    {% for hour, count in hour_counts.items() %}
+        <li>{{ hour }}:00 → {{ count }} requests</li>
+    {% endfor %}
+</ul>
+
+<h2>🔥 Busiest Hour</h2>
+<p>{{ busiest_hour }}:00</p>

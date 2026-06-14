@@ -1,0 +1,8 @@
+2025-06-14 14:10:00 INFO Server started
+2025-06-14 14:15:00 INFO User login success
+2025-06-14 14:20:00 ERROR 404 Page not found
+2025-06-14 15:05:00 ERROR 500 Internal server error
+2025-06-14 15:10:00 INFO File uploaded
+2025-06-14 15:15:00 ERROR 404 Missing resource
+2025-06-14 16:00:00 WARNING Disk usage high
+2025-06-14 16:05:00 ERROR 500 Database crash
